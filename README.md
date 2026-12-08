@@ -100,3 +100,4 @@ App/.streamlit/secrets.example.toml
 ```
 
 This file shows the format only. It does not contain real secrets..
+Shashank Gupta
